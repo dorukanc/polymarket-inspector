@@ -2,7 +2,7 @@
 
 A clean, modern web dashboard to inspect the trading activity and portfolio of any [Polymarket](https://polymarket.com) user. Built with **Next.js**, **Tailwind CSS**, and the **Polymarket Data & CLOB APIs**.
 
-![Polymarket Inspector Screenshot](https://via.placeholder.com/1200x600?text=Dashboard+Preview)
+![Polymarket Inspector Screenshot](https://github.com/dorukanc/polymarket-inspector/blob/main/polymarket-inspector.jpeg?raw=true)
 
 ## ✨ Features
 
